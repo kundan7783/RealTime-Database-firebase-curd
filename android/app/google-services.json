@@ -1,0 +1,243 @@
+{
+  "project_info": {
+    "project_number": "691691914310",
+    "firebase_url": "https://fir-4b53d-default-rtdb.firebaseio.com",
+    "project_id": "fir-4b53d",
+    "storage_bucket": "fir-4b53d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691691914310:android:0ab0bd67ff6bd980f47647",
+        "android_client_info": {
+          "package_name": "com.edugaon.firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691691914310-k5sqau6v4jsi6tb6suncm35g88u4n92e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.edugaon.firebase",
+            "certificate_hash": "f2e7da0ada43905baf20812739c6c4a57f9e8bdb"
+          }
+        },
+        {
+          "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpq-unZtAJFvQOt_9b_8eazze0OG3nqBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "691691914310-1it3d9ovove3l6m54khrq4dhj3nq9qef.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.edugaon.firebase.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691691914310:android:8b22a055aa9f2170f47647",
+        "android_client_info": {
+          "package_name": "com.edugaon.team_work_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpq-unZtAJFvQOt_9b_8eazze0OG3nqBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "691691914310-1it3d9ovove3l6m54khrq4dhj3nq9qef.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.edugaon.firebase.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691691914310:android:81611951bfed29f2f47647",
+        "android_client_info": {
+          "package_name": "com.example.auth_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691691914310-0b8edu3bieukqpto83tvrs3e2fv7vf6c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.auth_firebase",
+            "certificate_hash": "20a8ac264c09036334472b987c41b3756eb39d03"
+          }
+        },
+        {
+          "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpq-unZtAJFvQOt_9b_8eazze0OG3nqBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "691691914310-1it3d9ovove3l6m54khrq4dhj3nq9qef.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.edugaon.firebase.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691691914310:android:2aabfd156198de51f47647",
+        "android_client_info": {
+          "package_name": "com.example.demo_realtimedaabasease"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpq-unZtAJFvQOt_9b_8eazze0OG3nqBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "691691914310-1it3d9ovove3l6m54khrq4dhj3nq9qef.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.edugaon.firebase.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691691914310:android:f8e8a7ecd8f725bdf47647",
+        "android_client_info": {
+          "package_name": "com.example.randam_flut"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpq-unZtAJFvQOt_9b_8eazze0OG3nqBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "691691914310-1it3d9ovove3l6m54khrq4dhj3nq9qef.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.edugaon.firebase.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691691914310:android:0d1248fbe3740d46f47647",
+        "android_client_info": {
+          "package_name": "com.example.realtime_database_todo_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpq-unZtAJFvQOt_9b_8eazze0OG3nqBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "691691914310-fcemkcfqq4sgg8qdlio21ljagovb09vk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "691691914310-1it3d9ovove3l6m54khrq4dhj3nq9qef.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.edugaon.firebase.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
